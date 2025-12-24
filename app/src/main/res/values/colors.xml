@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Colors -->
+    <color name="primary_color">#6200EE</color>
+    <color name="primary_dark_color">#3700B3</color>
+    <color name="primary_light_color">#BB86FC</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_color">#03DAC6</color>
+    
+    <!-- Background Colors -->
+    <color name="background_color">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    
+    <!-- Action Colors -->
+    <color name="delete_color">#F44336</color>
+    <color name="complete_color">#4CAF50</color>
+    
+    <!-- Completed Task Colors -->
+    <color name="completed_text_color">#9E9E9E</color>
+    <color name="completed_card_background">#EEEEEE</color>
+</resources>
